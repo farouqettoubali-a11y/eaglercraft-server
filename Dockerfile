@@ -1,4 +1,4 @@
 FROM openjdk:17-slim
 WORKDIR /app
-COPY
+COPY./app
 CMD ["sh", "main.sh"]
